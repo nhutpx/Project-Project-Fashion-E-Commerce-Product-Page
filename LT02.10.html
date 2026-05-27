@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-commerce Product Page</title>
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        #flex-container {
+            display: flex;
+            flex: 1;
+            padding: 0px;
+            margin: 0px;
+            width: 100%;
+            height: 100vh;
+        }
+
+        .main-image {
+            flex: 2;
+        }
+
+        .item-image {
+            flex: 1;
+        }
+
+        /*Bên trái*/
+        .left-content {
+            display: flex;
+            flex-grow: 1;
+            gap: 10px;
+        }
+
+        /*bên phải*/
+        .right-content {
+            display: flex;
+            flex-grow: 1;
+            flex-direction: column;
+            align-items: flex-end;
+            font-family: Montserrat;
+            padding: 30px;
+            position: relative;
+        }
+
+        .shop {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .shop h2 {
+            font-size: 14px;
+        }
+
+        .shop img {
+            width: 25px;
+            height: 25px;
+        }
+
+        .about {
+            text-align: right;
+            margin-top: 80px;
+        }
+
+        .size {
+            font-size: 14px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .size button {
+            width: 42px;
+            height: 42px;
+            border: 1px solid black;
+            padding: 12px;
+            margin: 3px;
+        }
+
+        .sizeguide {
+            font-size: 12px;
+            text-decoration: underline;
+        }
+
+        .add {
+            font-size: 18px;
+            padding: 22px 115px;
+            color: white;
+            background: black;
+            top: 22px;
+            bottom: 22px;
+            border: none;
+        }
+
+        .shipping {
+            font-size: 12px;
+            line-height: 15px;
+            text-align: right;
+            padding-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="flex-container">
+        <!--Bên Trái-->
+        <div class="left-content">
+
+            <!--ảnh bên trái lớn-->
+            <div class="main-image">
+                <img src="images/image1.png">
+            </div>
+
+            <!--ảnh bên phải nhỏ-->
+            <div class="item-image">
+                <img src="images/image2.png">
+                <img src="images/image3.png">
+                <img src="images/image4.png">
+                <img src="images/image5.png">
+            </div>
+        </div>
+
+        <!--Bên phải-->
+        <div class="right-content">
+
+            <!--giỏ hàng-->
+            <div class="shop">
+                <h2> BEGIN SESION</h2>
+                <img src="images/Card.png">
+            </div>
+
+            <!--thông tin và giá-->
+            <div class="about">
+                <h1 style="font-size: 32px;">
+                    TRACK BUTTONS</h1>
+                <p style="font-size: 22px;">
+                    $ 199,99</p>
+                <p style="font-size: 14px; color: #828282;">
+                    IVORY WHITE | 7272/337</p>
+                <p style="font-size: 14px; line-height: 18px; margin-left: 150px;">
+                    We work with our suppliers, workers, unions and international
+                    bodies to develop a supply chain where human rights are promoted and respected,
+                    contributing to the United Nations Sustainable Devolopment Goals.
+                </p>
+            </div>
+
+            <!--nút size-->
+            <div class="size">
+                <button> EP</button>
+                <button> P</button>
+                <button> M</button>
+                <button> G</button>
+                <button> EG</button>
+            </div>
+
+            <!--SIZE GUIDE-->
+            <div class="sizeguide">
+                <p>SIZE GUIDE</p>
+            </div>
+
+            <!--NÚT THÊM VÀO GIỎ HÀNG-->
+            <button class="add"> ADD TO BAG</button>
+
+            <!--CACULATE-->
+            <div class="shipping">
+                <p> ADD TO FAVORITES</p>
+                <P> CALCULATE SHIPPING AND DELIVERY</P>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
